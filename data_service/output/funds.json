@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18 17:49:21",
+  "generated_at": "2026-12-21 21:15:38",
   "funds": [
     {
       "code": "519300",
       "name": "大成沪深300指数A",
-      "nav": 0.9901,
-      "acc_nav": 2.9217,
-      "nav_date": "2026-12-18",
-      "pct": 0.03,
+      "nav": 0.9892,
+      "acc_nav": 2.9208,
+      "nav_date": "2026-12-21",
+      "pct": -0.09,
       "adopted_source": "东方财富",
       "conflict": true,
       "conflicts": [
@@ -22,27 +22,27 @@
       "sources": [
         {
           "name": "东方财富",
-          "nav": 0.9901,
-          "acc_nav": 2.9217,
-          "nav_date": "2026-12-18",
-          "pct": 0.03,
+          "nav": 0.9892,
+          "acc_nav": 2.9208,
+          "nav_date": "2026-12-21",
+          "pct": -0.09,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 0.9901,
+          "nav": 0.9892,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.03,
+          "nav_date": "2026-12-21",
+          "pct": -0.09,
           "status": "ok",
           "scale": 10.15
         },
         {
           "name": "蛋卷",
-          "nav": 0.9901,
+          "nav": 0.9892,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.03,
+          "nav_date": "2026-12-21",
+          "pct": -0.09,
           "status": "ok",
           "scale": 9.94
         }
@@ -51,9 +51,9 @@
     {
       "code": "011234",
       "name": "宏利中债1-5年国开债指数A",
-      "nav": 1.0754,
-      "acc_nav": 1.1634,
-      "nav_date": "2026-12-18",
+      "nav": 1.0755,
+      "acc_nav": 1.1635,
+      "nav_date": "2026-12-21",
       "pct": 0.01,
       "adopted_source": "东方财富",
       "conflict": false,
@@ -61,26 +61,26 @@
       "sources": [
         {
           "name": "东方财富",
-          "nav": 1.0754,
-          "acc_nav": 1.1634,
-          "nav_date": "2026-12-18",
+          "nav": 1.0755,
+          "acc_nav": 1.1635,
+          "nav_date": "2026-12-21",
           "pct": 0.01,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 1.0754,
+          "nav": 1.0755,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
+          "nav_date": "2026-12-21",
           "pct": 0.01,
           "status": "ok",
           "scale": 0.015141
         },
         {
           "name": "蛋卷",
-          "nav": 1.0754,
+          "nav": 1.0755,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
+          "nav_date": "2026-12-21",
           "pct": 0.01,
           "status": "ok"
         }
@@ -89,37 +89,37 @@
     {
       "code": "000083",
       "name": "汇添富消费行业混合A",
-      "nav": 4.666,
-      "acc_nav": 4.666,
-      "nav_date": "2026-12-18",
-      "pct": 0.34,
+      "nav": 4.642,
+      "acc_nav": 4.642,
+      "nav_date": "2026-12-21",
+      "pct": -0.51,
       "adopted_source": "东方财富",
       "conflict": false,
       "conflicts": [],
       "sources": [
         {
           "name": "东方财富",
-          "nav": 4.666,
-          "acc_nav": 4.666,
-          "nav_date": "2026-12-18",
-          "pct": 0.34,
+          "nav": 4.642,
+          "acc_nav": 4.642,
+          "nav_date": "2026-12-21",
+          "pct": -0.51,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 4.666,
+          "nav": 4.642,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.34,
+          "nav_date": "2026-12-21",
+          "pct": -0.51,
           "status": "ok",
           "scale": 61.27
         },
         {
           "name": "蛋卷",
-          "nav": 4.666,
+          "nav": 4.642,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.34,
+          "nav_date": "2026-12-21",
+          "pct": -0.51,
           "status": "ok",
           "scale": 61.27
         }
@@ -128,10 +128,10 @@
     {
       "code": "005267",
       "name": "嘉实价值精选股票A",
-      "nav": 2.0803,
-      "acc_nav": 2.0803,
-      "nav_date": "2026-12-18",
-      "pct": 0.39,
+      "nav": 2.0723,
+      "acc_nav": 2.0723,
+      "nav_date": "2026-12-21",
+      "pct": -0.38,
       "adopted_source": "东方财富",
       "conflict": true,
       "conflicts": [
@@ -146,27 +146,27 @@
       "sources": [
         {
           "name": "东方财富",
-          "nav": 2.0803,
-          "acc_nav": 2.0803,
-          "nav_date": "2026-12-18",
-          "pct": 0.39,
+          "nav": 2.0723,
+          "acc_nav": 2.0723,
+          "nav_date": "2026-12-21",
+          "pct": -0.38,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 2.0803,
+          "nav": 2.0723,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.39,
+          "nav_date": "2026-12-21",
+          "pct": -0.38,
           "status": "ok",
           "scale": 22.89
         },
         {
           "name": "蛋卷",
-          "nav": 2.0803,
+          "nav": 2.0723,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.39,
+          "nav_date": "2026-12-21",
+          "pct": -0.38,
           "status": "ok",
           "scale": 21.9
         }
@@ -214,10 +214,10 @@
     {
       "code": "001717",
       "name": "工银前沿医疗股票A",
-      "nav": 2.97,
-      "acc_nav": 2.97,
-      "nav_date": "2026-12-18",
-      "pct": 0.71,
+      "nav": 3.004,
+      "acc_nav": 3.004,
+      "nav_date": "2026-12-21",
+      "pct": 1.14,
       "adopted_source": "东方财富",
       "conflict": true,
       "conflicts": [
@@ -232,27 +232,27 @@
       "sources": [
         {
           "name": "东方财富",
-          "nav": 2.97,
-          "acc_nav": 2.97,
-          "nav_date": "2026-12-18",
-          "pct": 0.71,
+          "nav": 3.004,
+          "acc_nav": 3.004,
+          "nav_date": "2026-12-21",
+          "pct": 1.14,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 2.97,
+          "nav": 3.004,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.71,
+          "nav_date": "2026-12-21",
+          "pct": 1.14,
           "status": "ok",
           "scale": 87.74
         },
         {
           "name": "蛋卷",
-          "nav": 2.97,
+          "nav": 3.004,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.71,
+          "nav_date": "2026-12-21",
+          "pct": 1.14,
           "status": "ok",
           "scale": 72.87
         }
@@ -261,37 +261,37 @@
     {
       "code": "005827",
       "name": "易方达蓝筹精选混合A",
-      "nav": 1.3796,
-      "acc_nav": 1.3796,
-      "nav_date": "2026-12-18",
-      "pct": 0.17,
+      "nav": 1.3761,
+      "acc_nav": 1.3761,
+      "nav_date": "2026-12-21",
+      "pct": -0.25,
       "adopted_source": "东方财富",
       "conflict": false,
       "conflicts": [],
       "sources": [
         {
           "name": "东方财富",
-          "nav": 1.3796,
-          "acc_nav": 1.3796,
-          "nav_date": "2026-12-18",
-          "pct": 0.17,
+          "nav": 1.3761,
+          "acc_nav": 1.3761,
+          "nav_date": "2026-12-21",
+          "pct": -0.25,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 1.3796,
+          "nav": 1.3761,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.17,
+          "nav_date": "2026-12-21",
+          "pct": -0.25,
           "status": "ok",
           "scale": 189.33
         },
         {
           "name": "蛋卷",
-          "nav": 1.3796,
+          "nav": 1.3761,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.17,
+          "nav_date": "2026-12-21",
+          "pct": -0.25,
           "status": "ok",
           "scale": 189.33
         }
@@ -300,10 +300,10 @@
     {
       "code": "004231",
       "name": "中欧行业成长混合（LOF）C",
-      "nav": 2.048,
-      "acc_nav": 2.246,
-      "nav_date": "2026-12-18",
-      "pct": 0.21,
+      "nav": 2.065,
+      "acc_nav": 2.263,
+      "nav_date": "2026-12-21",
+      "pct": 0.83,
       "adopted_source": "东方财富",
       "conflict": true,
       "conflicts": [
@@ -318,27 +318,27 @@
       "sources": [
         {
           "name": "东方财富",
-          "nav": 2.048,
-          "acc_nav": 2.246,
-          "nav_date": "2026-12-18",
-          "pct": 0.21,
+          "nav": 2.065,
+          "acc_nav": 2.263,
+          "nav_date": "2026-12-21",
+          "pct": 0.83,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 2.048,
+          "nav": 2.065,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.21,
+          "nav_date": "2026-12-21",
+          "pct": 0.83,
           "status": "ok",
           "scale": 17.42
         },
         {
           "name": "蛋卷",
-          "nav": 2.048,
+          "nav": 2.065,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.21,
+          "nav_date": "2026-12-21",
+          "pct": 0.83,
           "status": "ok",
           "scale": 3.9
         }
@@ -347,10 +347,10 @@
     {
       "code": "217022",
       "name": "招商产业债券A",
-      "nav": 1.8684,
-      "acc_nav": 2.1084,
-      "nav_date": "2026-12-18",
-      "pct": -0.06,
+      "nav": 1.868,
+      "acc_nav": 2.108,
+      "nav_date": "2026-12-21",
+      "pct": -0.02,
       "adopted_source": "东方财富",
       "conflict": true,
       "conflicts": [
@@ -365,27 +365,27 @@
       "sources": [
         {
           "name": "东方财富",
-          "nav": 1.8684,
-          "acc_nav": 2.1084,
-          "nav_date": "2026-12-18",
-          "pct": -0.06,
+          "nav": 1.868,
+          "acc_nav": 2.108,
+          "nav_date": "2026-12-21",
+          "pct": -0.02,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 1.8684,
+          "nav": 1.868,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": -0.06,
+          "nav_date": "2026-12-21",
+          "pct": -0.02,
           "status": "ok",
           "scale": 129.39
         },
         {
           "name": "蛋卷",
-          "nav": 1.8684,
+          "nav": 1.868,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": -0.06,
+          "nav_date": "2026-12-21",
+          "pct": -0.02,
           "status": "ok",
           "scale": 123.3
         }
@@ -394,10 +394,10 @@
     {
       "code": "110008",
       "name": "易方达稳健收益债B",
-      "nav": 1.4241,
-      "acc_nav": 2.6517,
-      "nav_date": "2026-12-18",
-      "pct": -0.22,
+      "nav": 1.4263,
+      "acc_nav": 2.6539,
+      "nav_date": "2026-12-21",
+      "pct": 0.15,
       "adopted_source": "东方财富",
       "conflict": true,
       "conflicts": [
@@ -412,27 +412,27 @@
       "sources": [
         {
           "name": "东方财富",
-          "nav": 1.4241,
-          "acc_nav": 2.6517,
-          "nav_date": "2026-12-18",
-          "pct": -0.22,
+          "nav": 1.4263,
+          "acc_nav": 2.6539,
+          "nav_date": "2026-12-21",
+          "pct": 0.15,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 1.4241,
+          "nav": 1.4263,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": -0.22,
+          "nav_date": "2026-12-21",
+          "pct": 0.15,
           "status": "ok",
           "scale": 311.03
         },
         {
           "name": "蛋卷",
-          "nav": 1.4241,
+          "nav": 1.4263,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": -0.22,
+          "nav_date": "2026-12-21",
+          "pct": 0.15,
           "status": "ok",
           "scale": 193.83
         }
@@ -441,10 +441,10 @@
     {
       "code": "000084",
       "name": "博时安盈债券A",
-      "nav": 1.2612,
-      "acc_nav": 1.5007,
-      "nav_date": "2026-12-18",
-      "pct": -0.01,
+      "nav": 1.2613,
+      "acc_nav": 1.5008,
+      "nav_date": "2026-12-21",
+      "pct": 0.01,
       "adopted_source": "东方财富",
       "conflict": true,
       "conflicts": [
@@ -459,27 +459,27 @@
       "sources": [
         {
           "name": "东方财富",
-          "nav": 1.2612,
-          "acc_nav": 1.5007,
-          "nav_date": "2026-12-18",
-          "pct": -0.01,
+          "nav": 1.2613,
+          "acc_nav": 1.5008,
+          "nav_date": "2026-12-21",
+          "pct": 0.01,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 1.2612,
+          "nav": 1.2613,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": -0.01,
+          "nav_date": "2026-12-21",
+          "pct": 0.01,
           "status": "ok",
           "scale": 27.83
         },
         {
           "name": "蛋卷",
-          "nav": 1.2612,
+          "nav": 1.2613,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": -0.01,
+          "nav_date": "2026-12-21",
+          "pct": 0.01,
           "status": "ok",
           "scale": 15.54
         }
@@ -488,10 +488,10 @@
     {
       "code": "519723",
       "name": "交银双轮动债券A",
-      "nav": 1.0624,
-      "acc_nav": 1.5514,
-      "nav_date": "2026-12-18",
-      "pct": -0.09,
+      "nav": 1.062,
+      "acc_nav": 1.551,
+      "nav_date": "2026-12-21",
+      "pct": -0.04,
       "adopted_source": "东方财富",
       "conflict": true,
       "conflicts": [
@@ -506,27 +506,27 @@
       "sources": [
         {
           "name": "东方财富",
-          "nav": 1.0624,
-          "acc_nav": 1.5514,
-          "nav_date": "2026-12-18",
-          "pct": -0.09,
+          "nav": 1.062,
+          "acc_nav": 1.551,
+          "nav_date": "2026-12-21",
+          "pct": -0.04,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 1.0624,
+          "nav": 1.062,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": -0.09,
+          "nav_date": "2026-12-21",
+          "pct": -0.04,
           "status": "ok",
           "scale": 7.91
         },
         {
           "name": "蛋卷",
-          "nav": 1.0624,
+          "nav": 1.062,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": -0.09,
+          "nav_date": "2026-12-21",
+          "pct": -0.04,
           "status": "ok",
           "scale": 4.75
         }
@@ -535,9 +535,9 @@
     {
       "code": "000198",
       "name": "天弘余额宝",
-      "nav": 0.2067,
-      "acc_nav": 0.743,
-      "nav_date": "2026-12-18",
+      "nav": 0.2064,
+      "acc_nav": 0.742,
+      "nav_date": "2026-12-21",
       "pct": 0.0,
       "adopted_source": "东方财富",
       "conflict": true,
@@ -545,18 +545,18 @@
         {
           "field": "nav",
           "values": {
-            "东方财富": 0.2067,
+            "东方财富": 0.2064,
             "盈米": 1.0,
-            "蛋卷": 0.2067
+            "蛋卷": 0.2064
           }
         }
       ],
       "sources": [
         {
           "name": "东方财富",
-          "nav": 0.2067,
-          "acc_nav": 0.743,
-          "nav_date": "2026-12-18",
+          "nav": 0.2064,
+          "acc_nav": 0.742,
+          "nav_date": "2026-12-21",
           "pct": 0.0,
           "status": "ok"
         },
@@ -564,16 +564,16 @@
           "name": "盈米",
           "nav": 1.0,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
+          "nav_date": "2026-12-21",
           "pct": 0.0,
           "status": "ok",
           "scale": 6451.36
         },
         {
           "name": "蛋卷",
-          "nav": 0.2067,
+          "nav": 0.2064,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
+          "nav_date": "2026-12-21",
           "pct": null,
           "status": "ok"
         }
@@ -582,10 +582,10 @@
     {
       "code": "000948",
       "name": "华夏沪港通恒生ETF联接A",
-      "nav": 1.2296,
-      "acc_nav": 1.2296,
-      "nav_date": "2026-12-18",
-      "pct": 0.54,
+      "nav": 1.2409,
+      "acc_nav": 1.2409,
+      "nav_date": "2026-12-21",
+      "pct": 0.92,
       "adopted_source": "东方财富",
       "conflict": true,
       "conflicts": [
@@ -600,27 +600,27 @@
       "sources": [
         {
           "name": "东方财富",
-          "nav": 1.2296,
-          "acc_nav": 1.2296,
-          "nav_date": "2026-12-18",
-          "pct": 0.54,
+          "nav": 1.2409,
+          "acc_nav": 1.2409,
+          "nav_date": "2026-12-21",
+          "pct": 0.92,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 1.2296,
+          "nav": 1.2409,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.54,
+          "nav_date": "2026-12-21",
+          "pct": 0.92,
           "status": "ok",
           "scale": 13.29
         },
         {
           "name": "蛋卷",
-          "nav": 1.2296,
+          "nav": 1.2409,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": 0.54,
+          "nav_date": "2026-12-21",
+          "pct": 0.92,
           "status": "ok",
           "scale": 7.98
         }
@@ -629,10 +629,10 @@
     {
       "code": "000217",
       "name": "华安黄金ETF联接C",
-      "nav": 2.6594,
-      "acc_nav": 2.6594,
-      "nav_date": "2026-12-18",
-      "pct": -0.51,
+      "nav": 2.6476,
+      "acc_nav": 2.6476,
+      "nav_date": "2026-12-21",
+      "pct": -0.44,
       "adopted_source": "东方财富",
       "conflict": true,
       "conflicts": [
@@ -647,27 +647,27 @@
       "sources": [
         {
           "name": "东方财富",
-          "nav": 2.6594,
-          "acc_nav": 2.6594,
-          "nav_date": "2026-12-18",
-          "pct": -0.51,
+          "nav": 2.6476,
+          "acc_nav": 2.6476,
+          "nav_date": "2026-12-21",
+          "pct": -0.44,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 2.6594,
+          "nav": 2.6476,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": -0.51,
+          "nav_date": "2026-12-21",
+          "pct": -0.44,
           "status": "ok",
           "scale": 414.05
         },
         {
           "name": "蛋卷",
-          "nav": 2.6594,
+          "nav": 2.6476,
           "acc_nav": null,
-          "nav_date": "2026-12-18",
-          "pct": -0.51,
+          "nav_date": "2026-12-21",
+          "pct": -0.44,
           "status": "ok",
           "scale": 280.82
         }
@@ -676,37 +676,37 @@
     {
       "code": "006291",
       "name": "南方养老2035(FOF)C",
-      "nav": 1.5717,
-      "acc_nav": 1.5717,
-      "nav_date": "2026-12-16",
-      "pct": -0.17,
+      "nav": 1.5697,
+      "acc_nav": 1.5697,
+      "nav_date": "2026-12-17",
+      "pct": -0.13,
       "adopted_source": "东方财富",
       "conflict": false,
       "conflicts": [],
       "sources": [
         {
           "name": "东方财富",
-          "nav": 1.5717,
-          "acc_nav": 1.5717,
-          "nav_date": "2026-12-16",
-          "pct": -0.17,
+          "nav": 1.5697,
+          "acc_nav": 1.5697,
+          "nav_date": "2026-12-17",
+          "pct": -0.13,
           "status": "ok"
         },
         {
           "name": "盈米",
-          "nav": 1.5717,
+          "nav": 1.5697,
           "acc_nav": null,
-          "nav_date": "2026-12-16",
-          "pct": -0.17,
+          "nav_date": "2026-12-17",
+          "pct": -0.13,
           "status": "ok",
           "scale": 6.71
         },
         {
           "name": "蛋卷",
-          "nav": 1.5717,
+          "nav": 1.5697,
           "acc_nav": null,
-          "nav_date": "2026-12-16",
-          "pct": -0.17,
+          "nav_date": "2026-12-17",
+          "pct": -0.13,
           "status": "ok"
         }
       ]
@@ -778,85 +778,85 @@
       "source": "新浪财经",
       "code": "000001",
       "name": "上证指数",
-      "price": 3619.74,
-      "change": 3.6976,
-      "pct": 0.1,
-      "volume": 4230093.0,
+      "price": 3624.2613,
+      "change": 4.5213,
+      "pct": 0.12,
+      "volume": 4147572.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-18 17:49:21"
+      "fetched_at": "2026-12-21 21:15:38"
     },
     {
       "source": "新浪财经",
       "code": "399001",
       "name": "深证成指",
-      "price": 10722.55,
-      "change": -90.681,
-      "pct": -0.84,
-      "volume": 521377514.0,
+      "price": 10833.03,
+      "change": 110.485,
+      "pct": 1.03,
+      "volume": 541012592.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-18 17:49:21"
+      "fetched_at": "2026-12-21 21:15:38"
     },
     {
       "source": "新浪财经",
       "code": "399006",
       "name": "创业板指",
-      "price": 2338.39,
-      "change": -28.082,
-      "pct": -1.19,
-      "volume": 21298212.0,
+      "price": 2365.32,
+      "change": 26.93,
+      "pct": 1.15,
+      "volume": 25433939.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-18 17:49:21"
+      "fetched_at": "2026-12-21 21:15:38"
     },
     {
       "source": "新浪财经",
       "code": "000300",
       "name": "沪深300",
-      "price": 3990.6961,
-      "change": -1.8454,
-      "pct": -0.05,
-      "volume": 1397001.0,
+      "price": 3987.4563,
+      "change": -3.2398,
+      "pct": -0.08,
+      "volume": 1369866.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-18 17:49:21"
+      "fetched_at": "2026-12-21 21:15:38"
     },
     {
       "source": "新浪财经",
       "code": "000905",
       "name": "中证500",
-      "price": 6477.8677,
-      "change": -58.3464,
-      "pct": -0.89,
-      "volume": 1204944.0,
+      "price": 6571.8049,
+      "change": 93.9372,
+      "pct": 1.45,
+      "volume": 1284423.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-18 17:49:21"
+      "fetched_at": "2026-12-21 21:15:38"
     },
     {
       "source": "新浪财经",
       "code": "000016",
       "name": "上证50",
-      "price": 2782.5715,
-      "change": 10.3354,
-      "pct": 0.37,
-      "volume": 318591.0,
+      "price": 2766.1757,
+      "change": -16.3958,
+      "pct": -0.59,
+      "volume": 304736.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-18 17:49:21"
+      "fetched_at": "2026-12-21 21:15:38"
     },
     {
       "source": "新浪财经",
       "code": "000688",
       "name": "科创50",
-      "price": 1343.896,
-      "change": 3.7777,
-      "pct": 0.28,
-      "volume": 111206.0,
+      "price": 1329.9753,
+      "change": -13.9207,
+      "pct": -1.04,
+      "volume": 97816.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-18 17:49:21"
+      "fetched_at": "2026-12-21 21:15:38"
     }
   ],
   "meta": {
