@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 20:05:19",
+  "generated_at": "2027-01-01 20:18:31",
   "funds": [
     {
       "code": "519300",
@@ -650,9 +650,9 @@
     {
       "code": "000198",
       "name": "天弘余额宝",
-      "nav": 0.2056,
-      "acc_nav": 0.752,
-      "nav_date": "2026-12-31",
+      "nav": 0.233,
+      "acc_nav": 0.766,
+      "nav_date": "2027-01-01",
       "pct": 0.0,
       "adopted_source": "东方财富",
       "conflict": true,
@@ -660,18 +660,26 @@
         {
           "field": "nav",
           "values": {
-            "东方财富": 0.2056,
+            "东方财富": 0.233,
             "盈米": 1.0,
-            "蛋卷": 0.2056
+            "蛋卷": 0.233
+          }
+        },
+        {
+          "field": "nav_date",
+          "values": {
+            "东方财富": "2027-01-01",
+            "盈米": "2026-12-31",
+            "蛋卷": "2027-01-01"
           }
         }
       ],
       "sources": [
         {
           "name": "东方财富",
-          "nav": 0.2056,
-          "acc_nav": 0.752,
-          "nav_date": "2026-12-31",
+          "nav": 0.233,
+          "acc_nav": 0.766,
+          "nav_date": "2027-01-01",
           "pct": 0.0,
           "status": "ok"
         },
@@ -686,9 +694,9 @@
         },
         {
           "name": "蛋卷",
-          "nav": 0.2056,
+          "nav": 0.233,
           "acc_nav": null,
-          "nav_date": "2026-12-31",
+          "nav_date": "2027-01-01",
           "pct": null,
           "status": "ok"
         }
@@ -924,7 +932,7 @@
       "volume": 4492025.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-31 20:05:19"
+      "fetched_at": "2027-01-01 20:18:31"
     },
     {
       "source": "新浪财经",
@@ -936,7 +944,7 @@
       "volume": 528115545.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-31 20:05:19"
+      "fetched_at": "2027-01-01 20:18:31"
     },
     {
       "source": "新浪财经",
@@ -948,7 +956,7 @@
       "volume": 24371815.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-31 20:05:19"
+      "fetched_at": "2027-01-01 20:18:31"
     },
     {
       "source": "新浪财经",
@@ -960,7 +968,7 @@
       "volume": 1869437.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-31 20:05:19"
+      "fetched_at": "2027-01-01 20:18:31"
     },
     {
       "source": "新浪财经",
@@ -972,7 +980,7 @@
       "volume": 1520068.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-31 20:05:19"
+      "fetched_at": "2027-01-01 20:18:31"
     },
     {
       "source": "新浪财经",
@@ -984,7 +992,7 @@
       "volume": 471168.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-31 20:05:19"
+      "fetched_at": "2027-01-01 20:18:31"
     },
     {
       "source": "新浪财经",
@@ -996,7 +1004,7 @@
       "volume": 90892.0,
       "is_close": true,
       "quote_time": "收盘",
-      "fetched_at": "2026-12-31 20:05:19"
+      "fetched_at": "2027-01-01 20:18:31"
     }
   ],
   "meta": {
